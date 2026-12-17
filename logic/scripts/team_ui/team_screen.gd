@@ -44,7 +44,7 @@ func _ready():
 	load_pokemon_database()
 	
 	if UserData.all_pokemon.is_empty():
-		for i in range(386):
+		for i in range(999):
 			UserData.add_pokemon(str(i+1), 1)
 	UserData.add_pokemon("58_1", 1)
 	UserData.add_pokemon("59_1", 1)

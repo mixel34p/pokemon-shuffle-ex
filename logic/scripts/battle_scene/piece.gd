@@ -284,7 +284,7 @@ func animate_match_pop():
 	tween.set_ease(Tween.EASE_OUT)
 	tween.set_trans(Tween.TRANS_BACK)
 	
-	tween.tween_property(self, "scale", Vector2(1.2, 1.2), 0.2)
+	tween.tween_property(self, "scale", Vector2(1.2, 1.2), 0.15)
 	
 	tween.set_ease(Tween.EASE_IN)
 	tween.set_trans(Tween.TRANS_CUBIC)

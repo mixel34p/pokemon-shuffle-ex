@@ -709,7 +709,7 @@ func mark_matches_sequentially(matches: Array):
 		tween.tween_property(piece, "modulate:a", 1.0, 0.1)
 		
 		if i < matches.size() - 1:
-			await get_tree().create_timer(0.05).timeout
+			await get_tree().create_timer(0.000000005).timeout
 	
 	for piece in matches:
 		piece.animate_match_pop()

@@ -130,6 +130,6 @@ func enemy_idle_jump_loop(original_pos: Vector2, original_scale: Vector2):
 
 
 func _on_button_button_down() -> void:
-	Datasharing.current_level = str(level_id)
+	Datasharing.current_level = "5"
 	get_tree().change_scene_to_file("res://logic/scenes/main.tscn")
 	print("Cargando nivel"+ Datasharing.current_level)
